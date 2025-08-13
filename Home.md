@@ -42,6 +42,6 @@ The author(s) and contributors **assume no responsibility** for any damage cause
 
 ---
 
-💡 **Start here** → [Main Command Index](link-to-command-page)  
-🔗 **Repository** → [kali-linux-commands-and-tutorial](link-to-repo)
+💡 **Start here** → [Main Command Index](https://github.com/kevzero/kali-linux-commands-and-tutorial/blob/main/commands_list.md)  
+🔗 **Repository** → [kali-linux-commands-and-tutorial](https://github.com/kevzero/kali-linux-commands-and-tutorial)
 
